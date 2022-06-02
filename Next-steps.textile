@@ -39,6 +39,7 @@ C4 Model
 * draw.io
 * PlantUml 
 * https://github.com/8T4/c4sharp
+* EA Enterprise Architect
 * Observabilidade (AppDynamics/DataDog/ApplicationInsights)
 
 ***
