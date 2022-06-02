@@ -1,3 +1,8 @@
+Palestras TDC 01/04/22
+***
+gRPC 
+
+***
 Palestras TDC 02/06/22
 
 ***
@@ -21,4 +26,5 @@ Keda Kubernetes
 * kubectl apply Scalling.yml
 
 ***
-Acoplamento
+DAPR Pub/Sub Pattern
+* 
