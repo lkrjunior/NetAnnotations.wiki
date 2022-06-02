@@ -4,9 +4,10 @@ Performance
 * Stopwatch (medir tempo preciso)
 * string.compare
 * List melhor ArrayList
-* Stack	tipos primeitivos
-* Heap	string classes
-* Garbage collector
+* Memoria
+** Stack = tipos primitivos (int, bool, etc)
+** Heap = string classes
+** Garbage collector (analisar em performance)
 * Entity 
 ** AsNoTrackingWithIdenty
 	
