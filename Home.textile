@@ -1,7 +1,7 @@
 Palestras TDC 02/06/22
 
-# Performance
-
+***
+Performance
 * Stopwatch (medir tempo preciso)
 * string.compare
 * List melhor ArrayList
@@ -11,14 +11,14 @@ Palestras TDC 02/06/22
 ** Garbage collector (analisar em performance)
 * Entity 
 ** AsNoTrackingWithIdenty
-	
-# Keda Kubernetes
 
+***	
+Keda Kubernetes
 * Escala baseada em eventos
 * git hub marraia
 * Instalar Keda via helm
 * configurar Scalling.yml
 * kubectl apply Scalling.yml
 
-# Acoplamento
-
+***
+Acoplamento
