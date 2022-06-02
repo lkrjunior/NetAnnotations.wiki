@@ -1,7 +1,8 @@
 Palestras TDC 01/04/22
 
 ***
-gRPC 
+* gRPC 
+* WinDevBox
 
 ***
 ***
@@ -32,3 +33,5 @@ DAPR Pub/Sub Pattern
 * Abstração para consumidores e produtores usando topico
 
 ***
+C4 Model
+* Ferramenta para desenhar arquitetura de software
