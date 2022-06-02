@@ -29,3 +29,6 @@ Keda Kubernetes
 
 ***
 DAPR Pub/Sub Pattern
+* Abstração para consumidores e produtores usando topico
+
+***
