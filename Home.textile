@@ -1,11 +1,12 @@
 Palestras TDC 02/06/22
 
 Performance
-* 	Stopwatch (medir tempo preciso)
-* 	string.compare
-* 	List melhor ArrayList
-* 		Stack	tipos primeitivos
-* 		Heap	string classes
+* Stopwatch (medir tempo preciso)
+* string.compare
+* List melhor ArrayList
+*  Stack	
+* tipos primeitivos
+*  Heap	string classes
 * 		Garbage collector
 * 	Entity 
 * 		AsNoTrackingWithIdenty
