@@ -35,3 +35,6 @@ DAPR Pub/Sub Pattern
 ***
 C4 Model
 * Ferramenta para desenhar arquitetura de software
+* https://c4model.com/
+* draw.io
+* PlantUml 
