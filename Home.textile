@@ -1,6 +1,6 @@
 Palestras TDC 02/06/22
 
-Performance
+bq. Performance
 * Stopwatch (medir tempo preciso)
 * string.compare
 * List melhor ArrayList
