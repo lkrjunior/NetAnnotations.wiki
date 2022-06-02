@@ -43,3 +43,15 @@ C4 Model
 * Observabilidade (AppDynamics/DataDog/ApplicationInsights)
 
 ***
+Arquitetura descentralizada e distribuída em .NET
+* Casa do codigo, livro de blockchein ethereum
+* ACL Azure
+* https://nethereum.com/
+
+***
+NATS.io
+* abrandaol - youtube
+* Produtor e consumidor
+* Solução de barramento
+* Para sistemas distribuidos (Mensageria, comando controle)
+* webhook
