@@ -13,6 +13,7 @@ Palestras TDC 02/06/22
 ** AsNoTrackingWithIdenty
 	
 # Keda Kubernetes
+
 * Escala baseada em eventos
 * git hub marraia
 * Instalar Keda via helm
@@ -20,3 +21,4 @@ Palestras TDC 02/06/22
 * kubectl apply Scalling.yml
 
 # Acoplamento
+
