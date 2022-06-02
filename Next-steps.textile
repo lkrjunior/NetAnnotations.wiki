@@ -27,4 +27,3 @@ Keda Kubernetes
 
 ***
 DAPR Pub/Sub Pattern
-* 
