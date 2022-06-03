@@ -1,9 +1,9 @@
-#Application Insights
+# Application Insights
 
-##Startup
+## Startup
 > services.AddApplicationInsightsTelemetry();
 
-##Program.cs
+## Program.cs
 
         public static IHostBuilder CreateHostBuilder(string[] args) =>
             Host.CreateDefaultBuilder(args)
@@ -18,7 +18,7 @@
                     builder.AddFilter<ApplicationInsightsLoggerProvider>("", LogLevel.Information);
                 });
 
-##Funcs to execute later
+## Funcs to execute later
 
                 Func<Task<Certificado>> func = async () => await GetCertificado(cnpj);
 
