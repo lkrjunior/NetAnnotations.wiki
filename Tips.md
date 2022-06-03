@@ -15,6 +15,6 @@
                 .ConfigureLogging((context, builder) =>
                 {
                     builder.AddApplicationInsights(context.Configuration["APPINSIGHTS_INSTRUMENTATIONKEY"]);
-
                     builder.AddFilter<ApplicationInsightsLoggerProvider>("", LogLevel.Information);
-                });`
+                });
+`
