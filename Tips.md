@@ -23,3 +23,8 @@
                 Func<Task<Certificado>> func = async () => await GetCertificado(cnpj);
 
                 var certificado = await func.Invoke();
+
+
+                Func<string, Task<Certificado>> func = async (cnpjFuncParam) => await GetCertificado(cnpjFuncParam);
+
+                var certificado = await func.Invoke(cnpj);
