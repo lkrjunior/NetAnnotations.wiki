@@ -4,6 +4,7 @@
 > services.AddApplicationInsightsTelemetry();
 
 ##Program.cs
+
 `        public static IHostBuilder CreateHostBuilder(string[] args) =>
             Host.CreateDefaultBuilder(args)
                 .ConfigureWebHostDefaults(webBuilder =>
