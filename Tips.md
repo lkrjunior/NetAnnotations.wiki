@@ -17,3 +17,9 @@
 
                     builder.AddFilter<ApplicationInsightsLoggerProvider>("", LogLevel.Information);
                 });
+
+##Funcs to execute later
+
+                Func<Task<Certificado>> func = async () => await GetCertificado(cnpj);
+
+                var certificado = await func.Invoke();
