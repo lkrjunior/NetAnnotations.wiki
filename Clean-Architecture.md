@@ -1,4 +1,4 @@
-##Backend
+## Backend
 
 ### Domain (No dependencies)
 &emsp; Interfaces, models, entities, enums, consts, exceptions
@@ -12,7 +12,7 @@
 ### Controllers/Web (Core/Application dependency)
 &emsp; Controllers using core/application
 
-##Frontend
+## Frontend
 
 ### UI (API integration)
 &emsp; User interfaces
