@@ -1,14 +1,14 @@
-## Domain
-### Interfaces, models, entities, enums, consts, exceptions
+### Domain (No dependencies)
+#### Interfaces, models, entities, enums, consts, exceptions
 
-## Core/Application
-### Implement the core, services, all using domains interfaces
+### Core/Application (Domain dependency)
+#### Implement the core, services, all using domains interfaces
 
-## Infrastructure
-### Implement infrastructure using domain interfaces 
+### Infrastructure (Core/Application dependency)
+#### Implement infrastructure using domain interfaces 
 
-## Controllers
-### Controllers using core/application
+### Controllers/Web (Core/Application dependency)
+#### Controllers using core/application
 
-## UI
-### User interfaces
+### UI (API integration)
+#### User interfaces
