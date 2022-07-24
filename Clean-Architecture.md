@@ -1,3 +1,5 @@
+<hr>
+
 ## Backend
 
 ### Domain (No dependencies)
@@ -13,6 +15,7 @@
 &emsp; Controllers using core/application
 
 <hr>
+<br>
 
 ## Frontend
 
