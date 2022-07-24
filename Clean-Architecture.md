@@ -12,6 +12,8 @@
 ### Controllers/Web (Core/Application dependency)
 &emsp; Controllers using core/application
 
+<hr>
+
 ## Frontend
 
 ### UI (API integration)
