@@ -1,5 +1,5 @@
 ### Domain (No dependencies)
-<p>#### Interfaces, models, entities, enums, consts, exceptions
+<p>#### Interfaces, models, entities, enums, consts, exceptions</p>
 
 ### Core/Application (Domain dependency)
 #### Implement the core, services, all using domains interfaces
