@@ -6,7 +6,7 @@
 &emsp; Interfaces, models, entities, enums, consts, exceptions
 
 ### Core/Application (Domain dependency)
-&emsp; Implement the core, services, all using domains interfaces
+&emsp; Implement the core, services, handlers, all using domains interfaces
 
 ### Infrastructure (Core/Application dependency or Domain dependency)
 &emsp; Implement infrastructure using domain interfaces 
