@@ -2,16 +2,16 @@
 
 ## Backend
 
-### Domain (No dependencies)
+### Domain[Entities] (No dependencies)
 &emsp; Models, entities, enums, consts, exceptions
 
-### Core/Application (Domain dependency)
+### Core/Application[Use Cases] (Domain dependency)
 &emsp; Interfaces, implement the core, services, handlers, all using interfaces
 
-### Infrastructure (Core/Application dependency)
+### Infrastructure[Infrastructure] (Core/Application dependency)
 &emsp; Implement infrastructure using core interfaces 
 
-### Controllers/Web (Core/Application dependency)
+### Controllers/Web[Controllers] (Core/Application dependency)
 &emsp; Controllers using core/application
 
 <hr>
