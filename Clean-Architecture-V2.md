@@ -11,7 +11,7 @@
 ### Infrastructure[Infrastructure] (Core/Application dependency)
 &emsp; Implement infrastructure using core interfaces 
 
-### Controllers/Web[Controllers] (Core/Application dependency)
+### Controllers/Web[Controllers] (Core/Application and Infrastructure dependency)
 &emsp; Controllers using core/application
 
 <hr>
